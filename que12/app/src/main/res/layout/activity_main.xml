@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Device States"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="12dp"/>
+
+        <!-- Wi-Fi -->
+        <TextView
+            android:id="@+id/tvWifi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Wi-Fi: —"
+            android:textSize="18sp"
+            android:paddingTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnWifiSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open Wi-Fi Settings"
+            android:layout_marginTop="6dp"/>
+
+        <!-- Bluetooth -->
+        <TextView
+            android:id="@+id/tvBluetooth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bluetooth: —"
+            android:textSize="18sp"
+            android:paddingTop="16dp"/>
+
+        <Button
+            android:id="@+id/btnBluetoothSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open Bluetooth Settings"
+            android:layout_marginTop="6dp"/>
+
+        <!-- GPS / Location provider -->
+        <TextView
+            android:id="@+id/tvGps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GPS (Location Provider): —"
+            android:textSize="18sp"
+            android:paddingTop="16dp"/>
+
+        <Button
+            android:id="@+id/btnLocationSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open Location Settings"
+            android:layout_marginTop="6dp"/>
+
+        <!-- Refresh -->
+        <Button
+            android:id="@+id/btnRefresh"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Refresh States"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/tvNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Note: For Bluetooth you may also need to grant BLUETOOTH_CONNECT on Android 12+. Test on a real device."
+            android:textSize="12sp"
+            android:paddingTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>
